@@ -71,4 +71,5 @@ protetto e non si tocca mai direttamente.
 
 - Mario Rossi *(esempio)*
 - Paloma Montani
+- Nanu
 - _(aggiungi qui il tuo nome)_
